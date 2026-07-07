@@ -1,0 +1,10 @@
+GET http://localhost:3000/api/v1/disasters/earthquakes
+
+###
+POST http://localhost:3000/api/v1/disasters/earthquakes
+Content-Type: application/json
+
+{
+    "magnitudo": 5,
+    "lokasi": "sulut"
+}

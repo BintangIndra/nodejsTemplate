@@ -1,0 +1,185 @@
+{"Infogempa":
+    {"gempa":
+    [
+        {
+            "Tanggal":"27 Jun 2026",
+            "Jam":"17:37:00 WIB",
+            "DateTime":"2026-06-27T10:37:00+00:00",
+            "Coordinates":"-6.99,125.83",
+            "Lintang":"6.99 LS",
+            "Bujur":"125.83 BT",
+            "Magnitude":"5.6",
+            "Kedalaman":"545 km",
+            "Wilayah":"202 km TimurLaut ALOR-NTT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"27 Jun 2026",
+            "Jam":"14:47:21 WIB",
+            "DateTime":"2026-06-27T07:47:21+00:00",
+            "Coordinates":"-8.96,111.16",
+            "Lintang":"8.96 LS",
+            "Bujur":"111.16 BT",
+            "Magnitude":"5.6",
+            "Kedalaman":"10 km",
+            "Wilayah":"86 km Tenggara PACITAN-JATIM",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"26 Jun 2026",
+            "Jam":"18:34:39 WIB",
+            "DateTime":"2026-06-26T11:34:39+00:00",
+            "Coordinates":"5.33,125.08",
+            "Lintang":"5.33 LU",
+            "Bujur":"125.08 BT",
+            "Magnitude":"6.8",
+            "Kedalaman":"10 km",
+            "Wilayah":"196 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"25 Jun 2026",
+            "Jam":"11:03:35 WIB",
+            "DateTime":"2026-06-25T04:03:35+00:00",
+            "Coordinates":"5.50,125.07",
+            "Lintang":"5.50 LU",
+            "Bujur":"125.07 BT",
+            "Magnitude":"5.3",
+            "Kedalaman":"10 km",
+            "Wilayah":"215 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"20 Jun 2026",
+            "Jam":"08:40:08 WIB",
+            "DateTime":"2026-06-20T01:40:08+00:00",
+            "Coordinates":"-4.95,102.95",
+            "Lintang":"4.95 LS",
+            "Bujur":"102.95 BT",
+            "Magnitude":"5.0",
+            "Kedalaman":"23 km",
+            "Wilayah":"47 km BaratDaya KAUR-BENGKULU",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"18 Jun 2026",
+            "Jam":"13:57:32 WIB",
+            "DateTime":"2026-06-18T06:57:32+00:00",
+            "Coordinates":"5.62,125.22",
+            "Lintang":"5.62 LU",
+            "Bujur":"125.22 BT",
+            "Magnitude":"5.5",
+            "Kedalaman":"10 km",
+            "Wilayah":"225 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"17 Jun 2026",
+            "Jam":"10:44:16 WIB",
+            "DateTime":"2026-06-17T03:44:16+00:00",
+            "Coordinates":"-9.57,119.44",
+            "Lintang":"9.57 LS",
+            "Bujur":"119.44 BT",
+            "Magnitude":"5.0",
+            "Kedalaman":"10 km",
+            "Wilayah":"10 km TimurLaut WAIKABUBAK-NTT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"17 Jun 2026",
+            "Jam":"01:29:38 WIB",
+            "DateTime":"2026-06-16T18:29:38+00:00",
+            "Coordinates":"-1.14,120.33",
+            "Lintang":"1.14 LS",
+            "Bujur":"120.33 BT",
+            "Magnitude":"5.1",
+            "Kedalaman":"5 km",
+            "Wilayah":"54 km BaratLaut POSO-SULTENG",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"16 Jun 2026",
+            "Jam":"11:14:00 WIB",
+            "DateTime":"2026-06-16T04:14:00+00:00",
+            "Coordinates":"-1.05,120.10",
+            "Lintang":"1.05 LS",
+            "Bujur":"120.10 BT",
+            "Magnitude":"5.2",
+            "Kedalaman":"10 km",
+            "Wilayah":"29 km Tenggara PALU-SULTENG",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"16 Jun 2026",
+            "Jam":"10:27:44 WIB",
+            "DateTime":"2026-06-16T03:27:44+00:00",
+            "Coordinates":"-1.04,120.23",
+            "Lintang":"1.04 LS",
+            "Bujur":"120.23 BT",
+            "Magnitude":"6.7",
+            "Kedalaman":"10 km",
+            "Wilayah":"42 km Tenggara PALU-SULTENG",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"15 Jun 2026",
+            "Jam":"22:30:22 WIB",
+            "DateTime":"2026-06-15T15:30:22+00:00",
+            "Coordinates":"5.60,125.39",
+            "Lintang":"5.60 LU",
+            "Bujur":"125.39 BT",
+            "Magnitude":"5.7",
+            "Kedalaman":"10 km",
+            "Wilayah":"209 km BaratLaut PULAUKARATUNG-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"13 Jun 2026",
+            "Jam":"19:05:35 WIB",
+            "DateTime":"2026-06-13T12:05:35+00:00",
+            "Coordinates":"1.10,126.20",
+            "Lintang":"1.10 LU",
+            "Bujur":"126.20 BT",
+            "Magnitude":"5.1",
+            "Kedalaman":"10 km",
+            "Wilayah":"125 km Tenggara BITUNG-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"13 Jun 2026",
+            "Jam":"09:05:50 WIB",
+            "DateTime":"2026-06-13T02:05:50+00:00",
+            "Coordinates":"5.72,125.50",
+            "Lintang":"5.72 LU",
+            "Bujur":"125.50 BT",
+            "Magnitude":"5.2",
+            "Kedalaman":"10 km",
+            "Wilayah":"205 km BaratLaut PULAUKARATUNG-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"13 Jun 2026",
+            "Jam":"02:33:51 WIB",
+            "DateTime":"2026-06-12T19:33:51+00:00",
+            "Coordinates":"3.01,127.98",
+            "Lintang":"3.01 LU",
+            "Bujur":"127.98 BT",
+            "Magnitude":"5.2",
+            "Kedalaman":"112 km",
+            "Wilayah":"83 km TimurLaut PULAUDOI-MALUT",
+            "Potensi":"Tidak berpotensi tsunami"
+        },
+        {
+            "Tanggal":"11 Jun 2026",
+            "Jam":"14:33:16 WIB",
+            "DateTime":"2026-06-11T07:33:16+00:00",
+            "Coordinates":"4.87,125.35",
+            "Lintang":"4.87 LU",
+            "Bujur":"125.35 BT",
+            "Magnitude":"5.6",
+            "Kedalaman":"10 km",
+            "Wilayah":"140 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
+            "Potensi":"Tidak berpotensi tsunami"}
+        ]
+    }
+}
